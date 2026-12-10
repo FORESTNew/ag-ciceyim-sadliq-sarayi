@@ -1,0 +1,96 @@
+{
+  "demo": true,
+  "contact": {
+    "phone": "(012) 434 59 49",
+    "wa1": "+994 50 226 26 39",
+    "wa2": "+994 55 226 26 39",
+    "instagram": "ag_ciceyim_sadliq_sarayi",
+    "open": "09:00",
+    "close": "00:00",
+    "address": {
+      "az": "Abbas Mirzə Şərifzadə küç. 307, İnşaatçılar metrosunun yanı, Bakı",
+      "ru": "ул. Аббаса Мирзы Шарифзаде, 307, рядом с м. Иншаатчылар, Баку",
+      "en": "307 Abbas Mirza Sharifzadeh St, next to Inshaatchilar metro, Baku"
+    },
+    "maps": "https://maps.app.goo.gl/RYUjSJuekZUUwXWr7"
+  },
+  "rating": {
+    "value": 5,
+    "count": 87,
+    "source": "Google"
+  },
+  "halls": {
+    "toy": "",
+    "banket": ""
+  },
+  "gallery": [],
+  "videos": [],
+  "instagramReels": [
+    {
+      "id": "DgIkPqjuSTb",
+      "cover": "uploads/mxi1sadx-32379c1d.jpg"
+    },
+    {
+      "id": "DS1-bCNjXA1",
+      "cover": "uploads/mxi1sah8-3fa18e27.jpg"
+    },
+    {
+      "id": "DAltIJDInMd",
+      "cover": "uploads/mxi1sal9-1a57907a.jpg"
+    }
+  ],
+  "events": [
+    {
+      "img": "assets/toy-bouquet.webp",
+      "title": {
+        "az": "Toy",
+        "ru": "Свадьба",
+        "en": "Wedding"
+      },
+      "text": {
+        "az": "Gəlinin girişindən son rəqsə qədər bütün gecə, sizin istədiyiniz kimi.",
+        "ru": "Весь вечер — от выхода невесты до последнего танца — так, как вы хотите.",
+        "en": "The whole evening, from the bride's entrance to the last dance, the way you want it."
+      }
+    },
+    {
+      "img": "assets/nisan-rings.webp",
+      "title": {
+        "az": "Nişan",
+        "ru": "Помолвка",
+        "en": "Engagement"
+      },
+      "text": {
+        "az": "İki ailənin tanışlığı üçün yığcam, zərif məclis.",
+        "ru": "Камерный, изящный вечер для знакомства двух семей.",
+        "en": "A smaller, elegant evening for two families to meet."
+      }
+    },
+    {
+      "img": "assets/xina-henna.webp",
+      "title": {
+        "az": "Xına gecəsi",
+        "ru": "Хна-геджеси",
+        "en": "Henna night"
+      },
+      "text": {
+        "az": "Adət-ənənəyə uyğun: şamlar, musiqi, şirniyyat süfrəsi.",
+        "ru": "По традиции: свечи, музыка, сладкий стол.",
+        "en": "Traditional: candles, music and a sweets table."
+      }
+    },
+    {
+      "img": "assets/banket-table.webp",
+      "title": {
+        "az": "Ad günü, banket",
+        "ru": "День рождения, банкет",
+        "en": "Birthday, banquet"
+      },
+      "text": {
+        "az": "Yubiley, kiçik toy və korporativ gecələr üçün banket zalı.",
+        "ru": "Банкетный зал для юбилеев, кичик-тоя и корпоративов.",
+        "en": "A banquet hall for jubilees, kiçik toy and corporate evenings."
+      }
+    }
+  ]
+}
